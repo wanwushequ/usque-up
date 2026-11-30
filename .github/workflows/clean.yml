@@ -2,8 +2,8 @@ name: clean
 
 on:
   schedule:
-    - cron: '0 18 * * *'   # 北京时间凌晨2点
-    - cron: '0 6 * * *'    # 北京时间下午2点
+    - cron: '0 16 * * *'   # 北京时间 00:00（午夜）
+    - cron: '0 4 * * *'    # 北京时间 12:00（中午
   workflow_dispatch:
 
 jobs:
