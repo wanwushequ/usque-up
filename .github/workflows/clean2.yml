@@ -3,7 +3,7 @@ name: clean2
 on:
   schedule:
     - cron: '0 22 * * *'   # 北京时间 06:00（清晨）
-    - cron: '0 10 * * *'   # 北京时间 18:00（傍晚）
+    - cron: '0 10 * * *'   # 北京时间 18:00（傍晚） 
   workflow_dispatch:
 
 jobs:
